@@ -1,0 +1,7 @@
+:root{--fg:#1d2433;--muted:#5b6478;--bg:#fafaf7;--accent:#2f5bd3}
+@media (prefers-color-scheme:dark){:root{--fg:#e8eaf0;--muted:#a2a9b8;--bg:#14161c;--accent:#8aa8ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 16px}
+h1{font-size:28px;margin:0 0 8px}h2{font-size:19px;margin:32px 0 8px}
+p,li{color:var(--fg)}.muted{color:var(--muted);font-size:14px}a{color:var(--accent)}
+nav a{margin-right:16px}
